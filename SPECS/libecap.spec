@@ -65,7 +65,7 @@ install -m644 %{SOURCE1} %{buildroot}%{_includedir}/%{name}/common/autoconf.h
 
 %changelog
 * Fri Aug 23 2019 Lubos Uhliarik <luhliari@redhat.com> - 1.0.1-2
-- Resolves: #1696354 - Ensure modular RPM upgrade path
+- Resolves: #1695587 - Ensure modular RPM upgrade path
 
 * Mon Aug 21 2017 Luboš Uhliarik <luhliari@redhat.com> - 1.0.1-1
 - new version 1.0.1
